@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|AtmConsole\\AtmConsole.csproj|c:\\users\\bogdan\\documents\\study\\2 course\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .net core\\lab1\\atmconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|AtmConsole\\AtmConsole.csproj|solutionrelative:atmconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-123456789012}|AtmWinApp\\AtmWinApp.csproj|c:\\users\\bogdan\\documents\\study\\2 course\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .net core\\lab1\\atmwinapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-123456789012}|AtmWinApp\\AtmWinApp.csproj|solutionrelative:atmwinapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|AtmLibrary\\AtmLibrary.csproj|c:\\users\\bogdan\\documents\\study\\2 course\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .net core\\lab1\\atmlibrary\\atmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|AtmLibrary\\AtmLibrary.csproj|solutionrelative:atmlibrary\\atmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-123456789012}|AtmWinApp\\AtmWinApp.csproj|c:\\users\\bogdan\\documents\\study\\2 course\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .net core\\lab1\\atmwinapp\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-123456789012}|AtmWinApp\\AtmWinApp.csproj|solutionrelative:atmwinapp\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-123456789012}|AtmWinApp\\AtmWinApp.csproj|c:\\users\\bogdan\\documents\\study\\2 course\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .net core\\lab1\\atmwinapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-123456789012}|AtmWinApp\\AtmWinApp.csproj|solutionrelative:atmwinapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|AtmLibrary\\AtmLibrary.csproj|c:\\users\\bogdan\\documents\\study\\2 course\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .net core\\lab1\\atmlibrary\\automatedtellermachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|AtmLibrary\\AtmLibrary.csproj|solutionrelative:atmlibrary\\automatedtellermachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|AtmLibrary\\AtmLibrary.csproj|c:\\users\\bogdan\\documents\\study\\2 course\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .net core\\lab1\\atmlibrary\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|AtmLibrary\\AtmLibrary.csproj|solutionrelative:atmlibrary\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|AtmLibrary\\AtmLibrary.csproj|c:\\users\\bogdan\\documents\\study\\2 course\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .net core\\lab1\\atmlibrary\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|AtmLibrary\\AtmLibrary.csproj|solutionrelative:atmlibrary\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-123456789012}|AtmWinApp\\AtmWinApp.csproj|c:\\users\\bogdan\\documents\\study\\2 course\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .net core\\lab1\\atmwinapp\\atmwinapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-123456789012}|AtmWinApp\\AtmWinApp.csproj|solutionrelative:atmwinapp\\atmwinapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmConsole\\Program.cs",
+              "RelativeDocumentMoniker": "AtmConsole\\Program.cs",
+              "ToolTip": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmConsole\\Program.cs",
+              "RelativeToolTip": "AtmConsole\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T08:53:57.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmWinApp\\Program.cs",
+              "RelativeDocumentMoniker": "AtmWinApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmWinApp\\Program.cs",
+              "RelativeToolTip": "AtmWinApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T08:40:38.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.resx",
+              "DocumentMoniker": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmWinApp\\MainForm.resx",
+              "RelativeDocumentMoniker": "AtmWinApp\\MainForm.resx",
+              "ToolTip": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmWinApp\\MainForm.resx",
+              "RelativeToolTip": "AtmWinApp\\MainForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-05T08:40:13.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmWinApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "AtmWinApp\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmWinApp\\MainForm.cs [Design]",
+              "RelativeToolTip": "AtmWinApp\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T08:40:05.35Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AutomatedTellerMachine.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmLibrary\\AutomatedTellerMachine.cs",
+              "RelativeDocumentMoniker": "AtmLibrary\\AutomatedTellerMachine.cs",
+              "ToolTip": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmLibrary\\AutomatedTellerMachine.cs",
+              "RelativeToolTip": "AtmLibrary\\AutomatedTellerMachine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T08:38:57.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AtmService.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmLibrary\\AtmService.cs",
+              "RelativeDocumentMoniker": "AtmLibrary\\AtmService.cs",
+              "ToolTip": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmLibrary\\AtmService.cs",
+              "RelativeToolTip": "AtmLibrary\\AtmService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T08:38:52.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bank.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmLibrary\\Bank.cs",
+              "RelativeDocumentMoniker": "AtmLibrary\\Bank.cs",
+              "ToolTip": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmLibrary\\Bank.cs",
+              "RelativeToolTip": "AtmLibrary\\Bank.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T08:38:50.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmLibrary\\Account.cs",
+              "RelativeDocumentMoniker": "AtmLibrary\\Account.cs",
+              "ToolTip": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmLibrary\\Account.cs",
+              "RelativeToolTip": "AtmLibrary\\Account.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T08:38:45.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AtmWinApp",
+              "DocumentMoniker": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmWinApp\\AtmWinApp.csproj",
+              "RelativeDocumentMoniker": "AtmWinApp\\AtmWinApp.csproj",
+              "ToolTip": "C:\\Users\\Bogdan\\Documents\\study\\2 course\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0456\u0457 \u0440\u043E\u0437\u0440\u043E\u0431\u043A\u0438 \u0434\u043E\u0434\u0430\u0442\u043A\u0456\u0432 .NET Core\\Lab1\\AtmWinApp\\AtmWinApp.csproj",
+              "RelativeToolTip": "AtmWinApp\\AtmWinApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-05T08:37:13.219Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

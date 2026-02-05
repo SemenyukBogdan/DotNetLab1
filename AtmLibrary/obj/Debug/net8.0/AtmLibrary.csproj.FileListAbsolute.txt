@@ -1,0 +1,11 @@
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\bin\Debug\net8.0\AtmLibrary.deps.json
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\bin\Debug\net8.0\AtmLibrary.dll
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\bin\Debug\net8.0\AtmLibrary.pdb
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\obj\Debug\net8.0\AtmLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\obj\Debug\net8.0\AtmLibrary.AssemblyInfoInputs.cache
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\obj\Debug\net8.0\AtmLibrary.AssemblyInfo.cs
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\obj\Debug\net8.0\AtmLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\obj\Debug\net8.0\AtmLibrary.dll
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\obj\Debug\net8.0\refint\AtmLibrary.dll
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\obj\Debug\net8.0\AtmLibrary.pdb
+C:\Users\Bogdan\Documents\study\2 course\Технології розробки додатків .NET Core\Lab1\AtmLibrary\obj\Debug\net8.0\ref\AtmLibrary.dll
